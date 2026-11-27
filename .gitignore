@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Runtime CRM database & exported files
+jarvis/data/
+data/
+*.db
+*.sqlite3
+*.xlsx
+*.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

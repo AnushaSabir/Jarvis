@@ -1,0 +1,20 @@
+# Core AI Brains (ChatGPT + Claude)
+openai>=1.40.0
+anthropic>=0.40.0
+python-dotenv>=1.0.1
+
+# Voice Input & Output
+SpeechRecognition>=3.11.0
+PyAudio>=0.2.14
+pyttsx3>=2.90
+audioop-lts>=0.2.1; python_version >= "3.13"
+
+# Web Search, Scraping & CRM Export
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+pandas>=2.2.0
+openpyxl>=3.1.5
+
+# Jarvis System Tools
+pyautogui>=0.9.54
+wikipedia>=1.4.0
