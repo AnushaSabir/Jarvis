@@ -17,6 +17,7 @@ data/
 *.sqlite3
 *.xlsx
 *.csv
+*.log
 
 # OS / Editor
 .DS_Store
